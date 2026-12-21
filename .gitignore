@@ -1,0 +1,7 @@
+.env
+.venv/
+data.json
+data.tmp
+__pycache__/
+*.pyc
+.DS_Store
